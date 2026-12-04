@@ -72,7 +72,7 @@ to define the required drawing behavior.
 
 ## Group Contributions
 - Ezekiel: Initial game development and GitHub setup.
-- [Teammate]: [Actual programming contribution]
+- Danielle: [Actual programming contribution]
 
 ## GitHub Repository
 https://github.com/EzekielKlien0817/comp120_assignment3
