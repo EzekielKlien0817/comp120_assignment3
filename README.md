@@ -61,18 +61,42 @@ to define the required drawing behavior.
 ## Python Libraries
 - tkinter
 - abc
+- unittest
 
 ## Testing
 - Application launch
 - Player turn switching
 - Horizontal, vertical and diagonal wins
 - Draw detection
-- Invalid move prevention
+- Invalid position and symbol validation
+- Occupied square feedback
+- Prevention of moves after winning
 - Restart functionality
 
-## Group Contributions
-- Ezekiel: Initial game development and GitHub setup.
-- Danielle: [Actual programming contribution]
+All nine automated unit tests passed successfully.
 
+To run the automated tests:
+
+    python3 -m unittest test_board -v
+
+## Group Contributions
+
+### Ezekiel Klien I. Macagba
+- Developed the initial Tic-Tac-Toe game.
+- Implemented the graphical interface and game logic.
+- Implemented all four OOP principles.
+- Managed the GitHub repository, milestones and issues.
+- Reviewed and tested the groupmate's contribution.
+- Prepared project documentation.
+
+### Danniele Miranda Tagliacossi
+- Improved board input validation.
+- Prevented invalid positions and symbols.
+- Prevented additional moves after winning.
+- Added occupied square feedback.
+- Developed nine automated unit tests.
+- Performed manual testing and debugging.
+- Submitted improvements through a separate GitHub
+  branch and pull request.
 ## GitHub Repository
 https://github.com/EzekielKlien0817/comp120_assignment3
