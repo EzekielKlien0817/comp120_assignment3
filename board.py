@@ -7,10 +7,18 @@ class Board:
         return self.__cells[index]
 
     def place_mark(self, index, symbol):
-        if self.__cells[index] == "":
-            self.__cells[index] = symbol
-            return True
-        return False
+        if type(index) is not int:
+            return False
+        if not 0 <= index < 9:
+            return False
+        if symbol not in ("X", "O"):
+            return False
+        if self.check_winner():
+            return False
+        if self.__cells[index] != "":
+            return False
+        self.__cells[index] = symbol
+        return True
 
     def check_winner(self):
         winning_combinations = [

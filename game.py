@@ -75,6 +75,9 @@ class Game:
         player = self.players[self.current_player]
 
         if not self.board.place_mark(index, player.symbol):
+            self.status.config(
+                text=f"Square occupied! {player.symbol}'s turn"
+            )
             return
 
         x = col * 100 + 50
